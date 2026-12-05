@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="format-detection" content="telephone=no"><meta name="description" content="Learn Lebanese Arabic (Arabizi) in English or Chinese · 学黎巴嫩语">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yalla Lebnene · Speak Lebanese</title>
+
+<style>
+:root{--paper:#ffffff;--ink:#1c2b2e;--mut:#5f7a7a;--ac:#13a15b;--deep:#0b7a43;--verm:#d9202b;--gold:#d9202b;--mist:#e6f3ec;--glass:rgba(255,255,255,.84);--line:rgba(28,43,46,.1);--sh:0 10px 34px rgba(11,122,67,.10);--ok:#c3ead9;--bad:#fbd3d6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;padding-bottom:120px;color:var(--ink);font:16px/1.55 Jost,system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:radial-gradient(900px 520px at 0% -10%,#d9f0e3,transparent 60%),radial-gradient(700px 440px at 100% 0%,#fde3e5,transparent 55%),var(--paper);background-attachment:fixed}
+.wrap{max-width:820px;margin:auto;padding:14px}
+h1,h2{font-family:"Cormorant Garamond",Georgia,"Songti SC","Noto Serif SC",serif;font-weight:500;margin:0}
+h1{font-size:36px;line-height:1.1;margin:22px 0 4px}h2{font-size:25px;margin:2px 0 6px}h1 em{color:var(--deep)}
+.cap{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);font-weight:500}
+.top{display:none;align-items:center;gap:12px;padding:8px 2px 0}
+.seal{width:38px;height:38px;background:var(--verm);color:#fff;border-radius:7px;display:grid;place-items:center;font:600 24px Jost,system-ui,"PingFang SC","Microsoft YaHei",sans-serif;box-shadow:0 4px 12px rgba(217,32,43,.3)}
+.hero{position:relative;overflow:hidden;border-radius:42px 42px 110px 42px;background:linear-gradient(180deg,#e6f4ec 0%,#ffffff 55%,#fdeaec 100%);min-height:430px;padding:24px 22px;border:1px solid var(--line);box-shadow:var(--sh)}
+.hero>*{position:relative;z-index:2}
+.hero>#mts,.hero>.sun,.hero>.mist,.hero>.ink{position:absolute;z-index:0}
+#mts{top:0;right:0;bottom:0;left:0;overflow:hidden}#mts svg{position:absolute;left:0;bottom:0;width:200%;height:58%;animation:drift linear infinite}
+.sun{right:13%;top:17%;width:78px;height:78px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ef5a63,#d9202b);opacity:.9;animation:breathe 7s ease-in-out infinite}
+.mist{left:-10%;right:-10%;bottom:6%;height:100px;background:radial-gradient(ellipse,rgba(255,255,255,.9),transparent 70%);filter:blur(10px);animation:mist 14s ease-in-out infinite alternate}
+.ink{right:10px;top:70px;z-index:1!important;font:italic 500 clamp(64px,21vw,128px)/1 "Cormorant Garamond",Georgia,"Songti SC","Noto Serif SC",serif;color:rgba(11,122,67,.08);animation:float 8s ease-in-out infinite;pointer-events:none}
+.hero h1{font-size:clamp(42px,11vw,68px);margin:14px 0 10px}
+.say{display:inline-block;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:8px 14px;margin-bottom:10px;max-width:88%;font-style:italic;box-shadow:0 4px 14px rgba(11,122,67,.08)}
+.goalrow{display:flex;align-items:center;gap:12px;margin:8px 0}
+.ringsv{width:64px;height:64px;transform:rotate(-90deg)}.rb,.rf{fill:none;stroke-width:7}.rb{stroke:rgba(11,122,67,.14)}
+.rf{stroke:var(--verm);stroke-linecap:round;stroke-dasharray:213.6;stroke-dashoffset:213.6;transition:stroke-dashoffset 1.1s cubic-bezier(.3,.9,.3,1)}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.chip{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:500}
+.bar{height:6px;background:rgba(255,255,255,.7);border-radius:9px;overflow:hidden;margin-top:12px;max-width:420px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--gold),var(--ac));background-size:200% 100%;animation:shimmer 3s linear infinite;transition:width .6s}
+button,a.btn{font:inherit;font-weight:500;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:8px 15px;cursor:pointer;text-decoration:none;display:inline-block;margin:6px 6px 0 0;white-space:nowrap;transition:transform .15s,box-shadow .2s,border-color .2s}
+@media(hover:hover){button:hover,a.btn:hover{border-color:var(--ac);box-shadow:0 4px 14px rgba(31,138,125,.18)}}
+button:active{transform:scale(.96)}
+button.on,.pri{background:linear-gradient(135deg,var(--ac),var(--deep));color:#fff;border-color:transparent}
+.ic{width:18px;height:18px;vertical-align:-4px;margin-right:4px;pointer-events:none}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));width:min(520px,calc(100% - 20px));display:flex;gap:2px;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:28px;padding:6px;box-shadow:0 14px 44px rgba(11,122,67,.2);z-index:20}
+nav button{flex:1;margin:0;display:flex;flex-direction:column;align-items:center;gap:2px;border:none;background:transparent;padding:8px 2px;border-radius:22px;font-size:11px;color:var(--mut)}
+nav button .ic{width:22px;height:22px;margin:0}
+nav button.on{background:var(--mist);color:var(--deep);box-shadow:none}
+.seg{display:flex;gap:4px;background:var(--mist);border-radius:99px;padding:4px;margin:12px 0 0;width:fit-content;max-width:100%;overflow-x:auto}
+.seg button{margin:0;border:none;background:transparent;padding:7px 16px;box-shadow:none}
+.seg button.on{background:#fff;color:var(--deep);box-shadow:0 2px 8px rgba(11,122,67,.15)}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:26px;padding:18px;margin:12px 0;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
+@media(hover:hover){.card:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(11,122,67,.16)}}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.tile{margin:0;text-align:left;padding:16px;border-radius:24px;white-space:normal;background:var(--glass)}
+.tile .ic{width:28px;height:28px;color:var(--ac);display:block;margin-bottom:8px}.tile b{display:block;font:500 22px "Cormorant Garamond",serif}.tile small{color:var(--mut)}
+.zh{font:500 27px/1.35 Jost,system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+
+.py{color:var(--deep);font-weight:500}.tip{color:var(--mut);font-size:14px}
+.sec{display:none}.sec.on{display:block}
+.sec.on>*{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.sec.on>*:nth-child(2){animation-delay:.05s}.sec.on>*:nth-child(3){animation-delay:.1s}.sec.on>*:nth-child(4){animation-delay:.15s}.sec.on>*:nth-child(n+5){animation-delay:.2s}
+#chBody>.card,#qz,#sbA{animation:rise .4s both}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px}
+.grid button{margin:0;min-height:64px;font-size:18px;white-space:normal;border-radius:22px;padding:10px}
+.ok{background:var(--ok)!important;color:#12372a!important;border-color:transparent!important;animation:pulseok .5s}.bad{background:var(--bad)!important;color:#5a1a12!important;animation:shake .35s}
+.hide{opacity:.15;pointer-events:none}
+.en{display:none;color:var(--mut)}.en.on{display:block}
+polyline{stroke-dasharray:200}.sec.on polyline{animation:draw 1.1s ease both}
+#toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:99px;z-index:30;display:none;max-width:92%;text-align:center;animation:rise .3s}
+.mic{width:96px;height:96px;border-radius:50%!important;font-size:34px;padding:0!important;margin:10px auto!important;display:block!important}
+.mic.rec{background:var(--verm)!important;animation:pulse 1.2s infinite}
+#modal{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(20,50,50,.45);backdrop-filter:blur(4px);display:none;place-items:center;z-index:40;padding:20px}
+.mbox{background:#fff;border-radius:28px;padding:22px;max-width:420px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.25);animation:rise .3s}
+.mbox .tip{font-size:15px;margin-bottom:8px}.mbox ol{padding-left:20px;margin:6px 0}
+.cf{position:fixed;z-index:50;pointer-events:none;font-family:"Noto Serif SC",serif;animation:pop 1s ease-out forwards}
+footer{text-align:center;margin:30px 0 10px}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes drift{to{transform:translateX(-50%)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes breathe{50%{transform:scale(1.07);opacity:1}}
+@keyframes mist{to{transform:translateX(7%)}}
+@keyframes shimmer{to{background-position:-200% 0}}
+@keyframes pop{to{transform:translate(var(--dx),calc(var(--dy) + 90px)) rotate(240deg);opacity:0}}
+@keyframes draw{from{stroke-dashoffset:200}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,32,43,.5)}100%{box-shadow:0 0 0 28px rgba(217,32,43,0)}}
+@keyframes pulseok{50%{transform:scale(1.06)}}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+h1 em{color:var(--deep)}.hero h1 em{color:var(--verm)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--verm) 0 33.3%,#fff 33.3% 66.6%,var(--ac) 66.6%);box-shadow:0 1px 0 var(--line);z-index:25}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;color:#fff;font:600 28px Jost,system-ui,"PingFang SC","Microsoft YaHei",sans-serif;flex:none}
+.who{margin:0;display:flex;align-items:center;gap:8px;padding:4px 14px 4px 4px;border-radius:99px;background:#fff;font-size:14px}
+.hero>#who{position:absolute;right:16px;top:16px;z-index:5}
+#login{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;display:none;overflow:auto;padding:24px 18px;background:radial-gradient(700px 420px at 0% 0%,#e3f4ea,transparent 60%),radial-gradient(600px 400px at 100% 100%,#fde3e5,transparent 60%),#fff}
+.lbox{max-width:440px;margin:auto;text-align:center;padding:10px 0 40px}
+.lflag{display:flex;height:10px;border-radius:6px;overflow:hidden;margin-bottom:26px;box-shadow:0 0 0 1px var(--line)}.lflag i{flex:1}.lflag i:nth-child(1){background:var(--verm)}.lflag i:nth-child(2){background:#fff}.lflag i:nth-child(3){background:var(--ac)}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
+.pcard{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px;border-radius:26px;white-space:normal}
+input,textarea{font:inherit;width:100%;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:6px 0;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--ac)}
+.sws{display:flex;gap:10px;justify-content:center;margin:8px 0 12px}.sws button{width:38px;height:38px;border-radius:50%;padding:0;margin:0;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}.sws button.on{box-shadow:0 0 0 3px var(--ink)}
+.shk{animation:shake .35s}
+.langseg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px}
+.langseg button{margin:0;border:none;background:transparent;padding:5px 13px;font-size:13px;box-shadow:none}
+.langseg button.on{background:var(--deep);color:#fff}
+.top{flex-wrap:wrap}
+@media(max-width:520px){#top>div:nth-child(2){display:none}}
+</style></head><body><div class="wrap">
+<div class="top" id="top"><div class="seal">3</div><div><b style="font:500 22px 'Cormorant Garamond',serif">Yalla Lebnene</b><div class="cap" id="mini" style="letter-spacing:.2em">Level 1</div></div><div class="langseg" id="lang2" style="margin-left:auto"></div><button class="who" id="who2" style="margin-left:8px"></button></div>
+<section class="hero" id="hero"><button class="who" id="who"></button><div class="langseg" id="lang1" style="margin:-6px 0 14px"></div><div id="mts"></div><div class="sun"></div><div class="mist"></div><div class="ink" aria-hidden="true">Yalla</div>
+<div style="display:flex;align-items:center;gap:10px"><div class="seal">3</div><div class="cap" id="date"></div></div>
+<h1 id="greet">Sabe7 el kheir,<br><em>yalla net3allam.</em></h1>
+<div class="say" id="msg">Welcome back. A few minutes today is plenty.</div>
+<div class="goalrow"><svg class="ringsv" viewBox="0 0 80 80"><circle class="rb" cx="40" cy="40" r="34"/><circle class="rf" id="ring" cx="40" cy="40" r="34"/></svg><div><b id="gtxt" style="font-size:19px">0 / 30 XP today</b><div class="tip">Daily goal</div></div></div>
+<div class="stats"><span class="chip" id="lv">Level 1</span><span class="chip" id="xp">0 XP</span><span class="chip" id="st">0 days</span><span class="chip" id="cnt">0 learned</span><span class="chip" id="alt">1,820 m</span></div>
+<div class="bar"><i id="bar" style="width:0%"></i></div></section>
+<div class="seg" id="sub" style="display:none"></div>
+<nav id="nav"></nav>
+
+<div class="sec on" id="s-today"><div class="card" id="wxb" style="display:none"></div><h1>Three for today</h1><div class="cap">Real Lebanese · what friends actually say</div>
+<div id="today"></div><h1>Keep going</h1><div class="tiles" id="tiles"></div><h1>Phrase library</h1><div id="all"></div></div>
+
+<div class="sec" id="s-story"><h1>Little stories</h1><div class="cap">Tap a line to hear it · 👀 reveals English</div><div id="stories"></div></div>
+
+<div class="sec" id="s-speak"><h1>Say it back</h1><div class="cap">Pronunciation practice</div>
+<div class="card" style="text-align:center"><div class="tip">Pick a phrase, listen, then tap the mic and say it.</div><div id="spSel"></div>
+<div class="zh" id="spZ" style="margin-top:10px"></div><div class="py" id="spP"></div><div id="spE" class="tip"></div>
+<button id="spH">Hear</button><button id="spG">Listen online</button>
+<button class="mic pri" id="mic">🎤</button><div id="spR" style="font-weight:500;min-height:50px"></div><div id="spA"></div></div></div>
+
+<div class="sec" id="s-chars"><h1>Lebanon Lab</h1><div class="cap">Replies · fun facts · jokes</div>
+<div class="stats" id="chMode" style="margin:10px 0"><button data-m="reply" class="on">Say &amp; reply</button><button data-m="facts">Fun facts</button><button data-m="jokes">Jokes</button><button data-m="quiz">Reply quiz</button></div><div id="chBody"></div></div>
+
+<div class="sec" id="s-games"><h1>Games</h1>
+<div class="card"><h2>Phrase match</h2><div class="tip">Match the Lebanese phrase to its meaning. Tap two cards.</div><div class="grid" id="mP" style="grid-template-columns:repeat(2,1fr);margin-top:8px"></div><button id="mPR">New round</button></div>
+<div class="card"><h2>Reply match</h2><div class="tip">Someone says it… what do you answer?</div><div class="grid" id="mC" style="grid-template-columns:repeat(2,1fr);margin-top:8px"></div><button id="mCR">New round</button></div>
+<div class="card"><h2>Sentence builder</h2><div class="tip">Tap the words in the right order.</div><div id="sbE" class="py" style="margin:6px 0"></div><div class="zh" id="sbA" style="min-height:70px"></div><div id="sbC"></div><button id="sbR">Reset</button><button id="sbN">Next →</button></div>
+<div class="card"><h2>Number decoder</h2><div class="tip" id="tnQ" style="font-size:16px;margin-bottom:8px"></div><div class="grid" id="tnO"></div></div>
+<div class="card"><h2>Speed quiz</h2><div id="qz"></div></div></div>
+
+<div class="sec" id="s-prog"><h1>My progress</h1><div class="cap">Everything you’ve learned so far</div><div class="card" id="prof"></div><div id="progBody"></div>
+<h2 style="margin-top:24px">Friends on this device</h2><div id="board"></div>
+<h2 style="margin-top:24px">Take your progress with you</h2><div class="card"><div class="tip">Profiles live on this device. To continue on another phone, copy your code here and restore it there.</div><div><button id="ex">Copy my code</button><button id="im">Restore from code</button></div><textarea id="code" rows="3" placeholder="Your progress code appears here. Paste a code here to restore it."></textarea></div>
+<h2 style="margin-top:24px">Settings</h2><div class="card"><div class="cap">Sound &amp; microphone</div><div id="vs" class="tip" style="margin:6px 0"></div><button id="tst" class="pri">Test sound</button><a class="btn" id="fullL" target="_blank" rel="noopener" href="https://claude.ai/artifact/3MkwhaG3jQZhjTmjyBC1oM">Open full page</a></div></div>
+
+<div class="sec" id="s-tone"><h1>Arabizi 101</h1><div class="cap">Reading Lebanese in numbers</div>
+<div class="card"><h2>The number letters</h2><div class="tip">Lebanese chat uses numbers for sounds English doesn’t have. Tap to hear.</div><div class="grid" id="nl" style="margin-top:10px;grid-template-columns:repeat(2,1fr)"></div></div>
+<div class="card"><h2>Franglais, the Lebanese way</h2><div class="tip">Lebanese mix Arabic, French and English in one sentence. These are safe to borrow.</div><div class="stats" id="fr" style="margin-top:8px"></div></div>
+<div class="card"><h2>Mini grammar</h2>
+<p><b>Bade</b> + noun = I want. <span class="tip">bade ahweh</span></p>
+<p><b>3am</b> + verb = I’m doing it right now. <span class="tip">3am beshteghil</span></p>
+<p><b>Ma / mish</b> = not. <span class="tip">ma fhemet, mish 7elo</span></p>
+<p><b>Enta / enti</b> = you (to a guy / to a girl). <span class="tip">kifak / kifik</span></p>
+<p><b>-ak / -ik</b> on the end = your (guy / girl). <span class="tip">3a albak, 3a albik</span></p></div></div>
+<footer class="cap">Small steps, every day</footer>
+</div><div id="toast"></div><div id="modal"><div class="mbox"><h2 id="mt"></h2><div id="mb" class="tip"></div><div id="mbtn"></div></div></div>
+<div id="login"><div class="lbox"><div class="langseg" id="lang3" style="margin-bottom:14px"></div><div class="lflag"><i></i><i></i><i></i></div>
+<svg viewBox="0 0 64 64" width="64" height="64"><path d="M32 4 46 24H38L50 40H40L54 58H10L24 40H14L26 24H18Z" fill="#0b7a43"/></svg>
+<h1 style="margin:8px 0 0">Yalla Lebnene</h1><div class="cap" id="lt">Who’s learning today?</div>
+<div class="lgrid" id="lprofiles"></div><div id="lform" style="display:none"></div>
+<div class="tip" style="margin-top:20px">Profiles stay on this device, so friends can each track their own progress.</div></div></div>
+<script>
+const $=s=>document.querySelector(s),R=a=>a[Math.floor(Math.random()*a.length)],sh=a=>[...a].sort(()=>Math.random()-.5);
+let PID="";
+function kk(k){return PID&&k[0]!=="@"?PID+":"+k:k}
+const S={get(k,d){try{const v=localStorage.getItem(kk(k));return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(kk(k),JSON.stringify(v))}catch(e){}}};
+const WX=/MicroMessenger/i.test(navigator.userAgent);let L=S.get("@lang",(WX||/^zh/i.test(navigator.language||""))?"zh":"en");
+{const a=S.get("@profiles",[]).find(p=>p.id===S.get("@active",""));let un="";try{un=sessionStorage.getItem("unlocked")}catch(e){}if(a&&(!a.pin||un===a.id))PID=a.id}
+function markList(k,v){const a=S.get(k,[]);if(!a.includes(v)){a.push(v);S.set(k,a)}}
+const RP=[
+["Sahtein!","صحتين","3a albak / 3a albik","ع قلبك","Said before or after eating. You reply “on your heart”.","Literally “two healths”: a wish for double health. The reply “3a albak” (to a man) or “3a albik” (to a woman) means “on your heart”, as in: may it do your heart good too. You’ll hear this at every Lebanese table."],
+["Marhaba! / Ahla!","مرحبا","Marhabteen! / Ahlein!","مرحبتين","Hello! You answer with a double hello.","Lebanese often answer a greeting with a doubled one (“marhabteen” = two hellos). It’s a friendly way of saying: I’ll give you even more back."],
+["Sabe7 el kheir!","صباح الخير","Sabe7 el noor!","صباح النور","Good morning! You reply “morning of light”.","Greetings are a small contest of kindness. They give you “morning of goodness” and you return “morning of light”. In the evening “Masa2 el kheir” gets “Masa2 el noor”."],
+["Yislamo ideik!","يسلمو إيديك","Allah ysalmak / ysalmik","الله يسلمك","Bless your hands! Said to whoever cooked or helped.","Your hands did the work, so your hands get the thanks. The reply means “may God keep you safe”. Use it for a meal, a favor, even a great football pass."],
+["Ya3teek el 3afyeh!","يعطيك العافية","Allah ye3afik","الله يعافيك","May you have strength! Said to someone working.","Say it to the waiter, the barber, a friend studying. It means “may God give you wellness”. The reply hands the same wish right back."],
+["Na3iman!","نعيما","Allah yin3am 3alek","الله ينعم عليك","Said after a haircut or a shower.","Surprise: Lebanese congratulate you after a haircut or a shower. It comes from “ni3me”, a blessing or comfort. Reply: “may God bless you”."],
+["Mabrouk!","مبروك","Allah ybarek fik. W 3a2bellak!","الله يبارك فيك وعقبالك","Congratulations! You reply with a blessing.","“3a2bellak” means “may it be your turn next”. You’ll hear it at weddings, graduations and new homes, especially if you’re single. Brace yourself."],
+["Hamdella 3a salemeh!","الحمدلله ع السلامة","Allah ysalmak","الله يسلمك","Welcome back! Said when someone returns from a trip.","Literally “thank God for your safety”. Say it when a friend lands, or recovers from being sick."],
+["Ahla w sahla!","أهلا وسهلا","Ahlein fik","أهلين فيك","Welcome! Said when you walk in.","“Ahlan” (family) and “sahlan” (easy): you’re among family and it will be easy. Hosts say it, and you answer “ahlein fik”."],
+["Tekram 3younak!","تكرم عيونك","Allah ykhallik","الله يخليك","Anything for you! (lit. honored be your eyes)","Eyes are precious, so you promise to honor them: a warm way to say “absolutely, my pleasure”. The reply: “may God keep you”."]];
+const FF=[
+["Why do Lebanese say “Yalla”?","It comes from “ya Allah” (oh God). Over time it shrank into a word meaning come on, let’s go, hurry up, okay, or even goodbye.","Why we say it","يلا"],
+["Why is “shu” the word for “what”?","“Shu” is a shortcut of an older, longer Arabic phrase meaning “what thing is it?”. Lebanese love short words.","Why we say it","شو"],
+["Why does everyone say “bade”?","“Bade” (I want) is usually explained as coming from an older “bi-widdi”, meaning “in my wish”. Add any noun: bade ahweh, bade mayy (water).","Why we say it","بدي"],
+["Why do Lebanese say 2 instead of “q”?","In many Lebanese accents the classic “q” sound softens into a quick stop in the throat. So “qaddesh” becomes 2addesh and “qalb” (heart) becomes 2alb. That’s why Arabizi uses a 2.","Sounds","قلب"],
+["Why is there French in Lebanese Arabic?","France ran Lebanon under a mandate from the 1920s until the 1940s, and French stayed in schools, food and daily talk. That’s why you’ll hear merci, bonjour, bravo and cava in the middle of Arabic sentences.","Language","مرسي"],
+["Where does the word “Bible” come from?","From the ancient Lebanese port city of Byblos (Jbeil). It traded papyrus, and the Greek word for book is linked to the city’s name. Byblos is also one of the oldest continuously inhabited cities in the world.","Lebanon","جبيل"],
+["Who spread one of the first alphabets?","The Phoenicians, who lived on today’s Lebanese coast. Their alphabet is an ancestor of the Greek and Latin letters you’re reading right now.","Lebanon","فينيقيا"],
+["How many religious communities does Lebanon officially recognize?","Eighteen. That’s one reason Lebanon has so many holidays, so many special foods, and so many friendly arguments at lunch.","Lebanon","لبنان"],
+["Are there more Lebanese abroad than in Lebanon?","By most estimates, yes. The diaspora is thought to be larger than the population at home. Brazil alone is often said to have millions of people of Lebanese descent.","Lebanon","لبنان"],
+["What’s unusual about Lebanon’s geography?","Lebanon is often described as the only country in the Middle East with no desert. In winter you can ski on Mount Lebanon and still reach the Mediterranean the same day.","Lebanon","لبنان"],
+["How big are the stones at Baalbek?","One stone at Baalbek’s Roman temples is estimated to weigh around 1,000 tons. People still argue about exactly how it was moved.","Lebanon","بعلبك"],
+["Why do we write 3 and 7 in Arabizi?","In the early days of mobile phones and chat, keyboards had no Arabic letters, so people borrowed numbers that look like them. 3 looks like a flipped “ayn” and 7 like a “7a”. It spread across the Arabic-speaking world.","Arabizi","عين"]];
+const JK=[
+["Why is a Lebanese person never lost in Beirut traffic?","Because it never moves. They always know exactly where they are.","3aj2a!","Traffic jam!","عجقة"],
+["What do you say when a Lebanese mom asks “Shbe3et?” (are you full?)","Doesn’t matter. She’s already refilling your plate.","Shbe3et?","Are you full?","شبعت"],
+["Your friend says “Khamas da2a2i2” (five minutes). How long is that?","Long enough to order your second coffee.","Ana jeyyi!","I’m coming!","أنا جاي"],
+["How do you know a Lebanese wedding has started?","Nobody is on time, everybody is hugging, and every single person hears “3a2bellak!”","3a2bellak!","May you be next!","عقبالك"],
+["Why do Lebanese say “Hi, kifak, cava?” in one breath?","Three languages, one greeting, zero commitment.","Hi, kifak, cava?","Hi, how are you?","هاي كيفك سيفا"],
+["What do you call a Lebanese person who arrives on time?","A tourist.","Sorry, ana met2akher!","Sorry, I’m late!","سوري أنا متأخر"],
+["Why did the guest bring 15 dishes to a “light dinner”?","Because in Lebanon “light” means enough for 20 people.","Fi ktir akel!","There’s so much food!","في كتير أكل"]];
+const P=[
+["Kifak? Cava?","KEE-fak? sa-VA","How are you? (to a guy)","To a girl say “Kifik”. “Cava” is French ça va. Lebanese mix Arabic, French and English in one sentence.","كيفك؟ سيفا؟"],
+["Ana mni7, enta kif?","a-na mnee-7, EN-ta keef","I’m good, you?","Mni7 = good. To a girl: “enti kif?”. The 7 is a raspy h from the throat.","أنا منيح، إنت كيف؟"],
+["Rawa2 bas 3am beshteghil","ra-WA2 bass 3am be-SHTEGH-il","Chilling, just working","Rawa2 = calm and relaxed. The 3am before a verb means you’re doing it right now.","رواق بس عم بشتغل"],
+["Shu fi ma fi?","shoo fee ma fee","What’s up?","Literally “what is there, what isn’t there?”. The classic hello. Perfect answer: “Ma fi shi” (nothing much).","شو في ما في؟"],
+["Yalla, bye!","YAL-la, bye","Let’s go / hurry up / okay, bye!","The most useful Lebanese word. Comes from “ya Allah” and means come on, let’s go, hurry, or a friendly goodbye.","يلا باي"],
+["Habibi! / Habibti!","ha-BEE-bee / ha-BEEB-tee","My dear (to a guy / to a girl)","Said to friends, family, taxi drivers and shopkeepers. It’s not romantic.","حبيبي"],
+["Ya3ni…","YA3-nee","I mean… / like… / so-so","Every Lebanese sentence has at least one ya3ni. It buys you thinking time.","يعني"],
+["Walla!","WAL-la","Really! / I swear!","Short for “by God”. Add wide eyes for gossip: “Walla?!”","والله"],
+["Ktir 7elo!","ktir H-ELL-o","So nice! / That’s cool!","ktir = very, 7elo = sweet or nice. Say “ktir ktir” for extra.","كتير حلو"],
+["Ma fhemet, 3eed shwayy","ma f-HEM-et, 3eed SHWAY-y","I didn’t get it, say it again slowly","3eed = repeat, shwayy = a little. Friends love it when you try.","ما فهمت، عيد شوي"],
+["Bade ahweh w manoushe","BA-de AH-weh w ma-NOO-she","I want a coffee and a manoushe","Bade = I want. Works with any noun: bade mayy (water), bade fatoush.","بدي قهوة ومنقوشة"],
+["2addesh hayda?","ADD-esh HAY-da","How much is this?","The 2 is a quick throat stop (Lebanese softens the “q”). For something feminine say “hayde”.","قديش هيدا؟"],
+["8ali ktir! Nezzel shwayy","GHA-lee ktir, NEZ-zel SHWAY-y","Too expensive! Lower it a bit","8 is the gh sound, like a French r. Smile while you bargain.","غالي كتير، نزل شوي"],
+["Wein el 7ammem?","wayn el HAM-mem","Where’s the bathroom?","Wein = where. Hammem literally means bath.","وين الحمام؟"],
+["Ma fi mshekle","ma fee MSHEK-le","No problem","Or “mashi el 7al”, literally “the situation is walking”.","ما في مشكلة"],
+["Shou hal shob!","shoo hal SHOHB","It’s so hot!","“Shob” is the Lebanese word for scorching summer heat. Complaining about the weather is a national sport, along with traffic.","شو هالشوب"],
+["Tfaddal!","tfad-DAL","Go ahead / come in / help yourself","Lebanese hospitality in one word. You’ll hear it every time food appears.","تفضل"],
+["Ya 3eib el shoum!","ya 3eeb el SHOOM","Shame on you! (joking)","Said to friends with a grin. “Shoum” means bad luck. Never to someone you just met.","يا عيب الشوم"],
+["Ta2burni!","ta2-BUR-nee","I love you to death!","Literally “you’ll bury me”: you’re so sweet it kills me. The most Lebanese compliment ever.","تقبرني"],
+["Khalas!","kha-LASS","Enough! / Done! / Okay fine!","Khalas = finished. It ends arguments, dinners and phone calls.","خلص"]];
+const E=["Ktir mni7! Keep going.","Bravo 3aleik!","Yalla yalla, you’re on fire.","Soon you’ll bargain like a local.","Ya batal! Mashi el 7al.","Your friends will be impressed.","Mistakes are normal. Even Lebanese mix up their French."];
+let xp=S.get("xp",0),learned=S.get("learned",[]);
+function toast(t){const e=$("#toast");e.textContent=t.replace(/[\u2600-\u27BF\uFE0F]|[\uD83C-\uD83E][\uDC00-\uDFFF]/g,"").trim();e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",4500)}
+function cheer(t){$("#msg").textContent=(t||R(E)).replace(/[\u2600-\u27BF\uFE0F]|[\uD83C-\uD83E][\uDC00-\uDFFF]/g,"").trim()}
+function addXP(n,t){const b=dayXP();xp+=n;S.set("xp",xp);S.set("dxp",{d:new Date().toDateString(),n:b+n});stats();cheer(t||R(E));burst();if(b<30&&b+n>=30)setTimeout(()=>{cheer("Daily goal complete. Beautiful work.");burst(1)},900)}
+function stats(){setTimeout(ui,0);$("#lv").textContent="Level "+(Math.floor(xp/60)+1);$("#xp").textContent=xp+" XP";$("#bar").style.width=(xp%60)/60*100+"%";$("#cnt").textContent=learned.length+" learned";$("#alt").textContent="Altitude "+(1820+xp*8).toLocaleString("en-US")+" m";
+const t=new Date().toDateString();let s=S.get("streak",{n:0,l:""});if(s.l!==t){s={n:s.l===new Date(Date.now()-864e5).toDateString()?s.n+1:1,l:t};S.set("streak",s)}$("#st").textContent=s.n+" day"+(s.n>1?"s":"")}
+// ---- speech: online voice first, device voice as backup ----
+let voice=null,helped=false,snd="",onlineBad=0,curAu=null;const AU={};
+const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+const FULL="https://claude.ai/artifact/3MkwhaG3jQZhjTmjyBC1oM";
+if(!inFrame)$("#fullL").style.display="none";
+function modal(t,b,btns){$("#mt").textContent=t;$("#mb").innerHTML=b;const m=$("#mbtn");m.innerHTML="";btns.forEach(([l,a,p])=>{const x=document.createElement(typeof a==="string"?"a":"button");x.textContent=l;x.className=(p?"pri ":"")+"btn";if(typeof a==="string"){x.href=a;x.target="_blank";x.rel="noopener"}x.onclick=()=>{$("#modal").style.display="none";if(typeof a==="function")a()};m.append(x)});$("#modal").style.display="grid"}
+function setSnd(m){snd=m;$("#vs").textContent=m==="online"?"Sound: online voice ✓":"Sound: this device’s voice ✓"}
+function pickV(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/^ar[-_]LB/i.test(x.lang))||v.find(x=>/^ar/i.test(x.lang))||null;if(!snd)$("#vs").textContent=voice?"Device Arabic voice found.":"Tap Test sound to check your audio.";return v.length}catch(e){return 0}}
+function hostHelp(){modal("Sound is blocked inside Claude","Claude’s preview window can’t load outside audio, and this phone has no Arabic voice to fall back on, so there is nothing to play. The fix takes about two minutes and needs no phone settings:<ol><li>Save this page with the download button at the top of the preview (or the file I sent in chat).</li><li>Drop the file on Netlify Drop (free). Sign up to keep the link.</li><li>Open your new link. Sound streams straight from the internet.</li></ol>Until then, <b>Listen online</b> on any phrase opens Google Translate with audio.",[["Open Netlify Drop","https://app.netlify.com/drop",1],["Close",()=>{}]])}
+function fail(){if(helped)return;helped=true;if(inFrame)hostHelp();else toast("Couldn’t play audio. Check your internet connection.")}
+if("speechSynthesis" in window){pickV();speechSynthesis.onvoiceschanged=pickV;let tr=0;const iv=setInterval(()=>{if(pickV()||++tr>20)clearInterval(iv)},700)}
+const GU=t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q="+encodeURIComponent(t);
+const BU=t=>"https://fanyi.baidu.com/gettts?lan=ara&spd=3&source=web&text="+encodeURIComponent(t);
+function playUrl(u,r){return new Promise((ok,no)=>{try{let a=AU[u];if(!a){a=new Audio();a.preload="auto";a.src=u;AU[u]=a}curAu=a;try{a.currentTime=0}catch(e){}a.playbackRate=r&&r<.65?.7:1;let d=0,tm=0;const bad=()=>{if(d)return;d=1;clearTimeout(tm);delete AU[u];no(new Error("x"))};tm=setTimeout(bad,5000);a.onerror=bad;const p=a.play();if(p&&p.then)p.then(()=>{if(!d){d=1;clearTimeout(tm);ok()}},bad);else{d=1;clearTimeout(tm);ok()}}catch(e){no(e)}})}
+function playOnline(t,r){const f=L==="zh"?[BU,GU]:[GU],go=i=>i>=f.length?Promise.reject(new Error("none")):playUrl(f[i](t),r).catch(()=>go(i+1));return go(0)}
+function nativeSay(t,r){if(!("speechSynthesis" in window)){fail();return}
+pickV();try{speechSynthesis.resume()}catch(e){}
+const run=()=>{const u=new SpeechSynthesisUtterance(t);u.lang=voice?voice.lang:"ar-LB";u.rate=r||.85;if(voice)u.voice=voice;let ok=false;u.onstart=()=>{ok=true;setSnd("device")};u.onerror=e=>{if(e.error!=="interrupted"&&e.error!=="canceled")fail()};speechSynthesis.speak(u);setTimeout(()=>{if(!ok)fail()},1800)};
+if(speechSynthesis.speaking||speechSynthesis.pending){speechSynthesis.cancel();setTimeout(run,120)}else run()}
+function say(t,r){try{if(curAu)curAu.pause();if("speechSynthesis" in window)speechSynthesis.cancel()}catch(e){}
+if(Date.now()<onlineBad){nativeSay(t,r);return}
+playOnline(t,r).then(()=>setSnd("online"),()=>{onlineBad=Date.now()+60000;nativeSay(t,r)})}
+$("#tst").onclick=()=>{helped=false;onlineBad=0;say("مرحبا، كيفك؟",.8)};
+const gt=t=>L==="zh"?"https://fanyi.baidu.com/#ara/zh/"+encodeURIComponent(t):"https://translate.google.com/?sl=ar&tl=en&op=translate&text="+encodeURIComponent(t);
+// ---- nav ----
+const IC={home:"M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z",book:"M4 4h6a3 3 0 0 1 2 1 3 3 0 0 1 2-1h6v15h-6a3 3 0 0 0-2 1 3 3 0 0 0-2-1H4z M12 5v15",mic:"M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M5 11a7 7 0 0 0 14 0 M12 18v3",star:"M12 3l2.5 6 6.5.5-5 4.3 1.6 6.4L12 17l-5.6 3.2L8 13.8 3 9.5l6.5-.5z",me:"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21a8 8 0 0 1 16 0",spk:"M4 9v6h4l5 4V5L8 9z M16.5 8.5a5 5 0 0 1 0 7"};
+const ic=k=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${IC[k]}"/></svg>`;
+const G=[["today","Today","home",[["today","Phrases"]]],["study","Lab","book",[["chars","Lebanon Lab"],["tone","Arabizi 101"]]],["speak","Speak","mic",[["speak","Say it"],["story","Stories"]]],["games","Play","star",[["games","Games"]]],["prog","Me","me",[["prog","Progress"]]]];
+G.forEach(([k,l,i,subs])=>{const b=document.createElement("button");b.dataset.g=k;b.innerHTML=ic(i)+"<span>"+l+"</span>";b.onclick=()=>go(subs[0][0]);$("#nav").append(b)});
+function go(id){if(id==="prog")renderProg();const g=G.find(x=>x[3].some(y=>y[0]===id));
+document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x.dataset.g===g[0]));
+const sub=$("#sub");sub.innerHTML="";sub.style.display=g[3].length>1?"flex":"none";g[3].forEach(([sid,l])=>{const b=document.createElement("button");b.textContent=l;b.className=sid===id?"on":"";b.onclick=()=>go(sid);sub.append(b)});
+document.querySelectorAll(".sec").forEach(x=>x.classList.remove("on"));$("#s-"+id).classList.add("on");
+$("#hero").style.display=id==="today"?"block":"none";$("#top").style.display=id==="today"?"none":"flex";try{scrollTo({top:0,behavior:"smooth"})}catch(e){}}
+let lp=[innerWidth/2,innerHeight/2];addEventListener("pointerdown",e=>{lp=[e.clientX,e.clientY]},true);
+function burst(big){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;const n=big?30:12,cols=["#d9202b","#13a15b","#0b7a43","#ef5a63"],ch=["🌲","❤","✦","●"];
+for(let i=0;i<n;i++){const e=document.createElement("i");e.className="cf";e.textContent=R(ch);const a=Math.random()*6.28,d=60+Math.random()*(big?230:110);e.style.cssText=`left:${lp[0]}px;top:${lp[1]}px;color:${R(cols)};--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d-50}px;font-size:${10+Math.random()*14}px`;document.body.append(e);setTimeout(()=>e.remove(),1100)}}
+function dayXP(){const d=S.get("dxp",{d:"",n:0});return d.d===new Date().toDateString()?d.n:0}
+function ui(){const n=dayXP();$("#ring").style.strokeDashoffset=213.6*(1-Math.min(n/30,1));$("#gtxt").textContent=Math.min(n,30)+" / 30 XP today";$("#mini").textContent="Level "+(Math.floor(xp/60)+1)+" · "+xp+" XP"}
+function ridge(seed,base,amp,fill,dur,op){let a=seed;const r=()=>(a=a*16807%2147483647)/2147483647,p=[];for(let i=0;i<8;i++)p.push([i*100,Math.round(base-r()*amp)]);
+const pts=[...p,...p.map(([x,y])=>[x+800,y]),[1600,p[0][1]]],v=document.createElementNS("http://www.w3.org/2000/svg","svg");v.setAttribute("viewBox","0 0 1600 300");v.setAttribute("preserveAspectRatio","none");
+v.innerHTML=`<polygon points="${pts.map(q=>q.join(",")).join(" ")} 1600,300 0,300" fill="${fill}" opacity="${op}"/>`;v.style.animationDuration=dur+"s";$("#mts").append(v)}
+// ---- phrases ----
+function card(i){const p=P[i],d=document.createElement("div");d.className="card";const q=encodeURIComponent(p[0].replace(/[?!…,]/g," ").trim()+" Lebanese"),q2=encodeURIComponent("黎巴嫩语 "+p[0].replace(/[?!…,]/g," ").trim());
+d.innerHTML=`<div class="zh">${p[0]}</div><div class="py">${p[1]}</div><div><b>${p[2]}</b></div><div class="tip">${p[3]}</div>
+<button class="pri" data-a="s">${ic("spk")}Hear</button><button data-a="sl">Slow</button><a class="btn" target="_blank" rel="noopener" href="${gt(p[4])}">Listen online</a><button data-a="p">${ic("mic")}Say it</button>
+<a class="btn" target="_blank" rel="noopener" href="${L==="zh"?"https://search.bilibili.com/all?keyword="+q2:"https://www.youtube.com/results?search_query="+q}">Real-life clips</a>
+<button data-a="l">${learned.includes(i)?"Learned ✓":"Mark as known"}</button>`;
+d.onclick=e=>{const a=e.target.dataset.a;if(a==="s")say(p[4]);if(a==="sl")say(p[4],.5);if(a==="p"){setSp(i);go("speak")}
+if(a==="l"){if(learned.includes(i))learned=learned.filter(x=>x!==i);else{learned.push(i);addXP(10,"+10 XP. “"+p[0]+"” is yours now.")}S.set("learned",learned);stats();render()}};return d}
+function render(){const t=$("#today");t.innerHTML="";const d=Math.floor(Date.now()/864e5);for(let k=0;k<3;k++)t.append(card((d*3+k)%P.length));const a=$("#all");a.innerHTML="";P.forEach((_,i)=>a.append(card(i)))}
+// ---- say it back ----
+let spI=0,mr=null;
+function setSp(i){spI=i;const p=P[i];$("#spZ").textContent=p[0];$("#spP").textContent=p[1];$("#spE").textContent=p[2];$("#spR").textContent="";$("#spA").innerHTML="";$("#spG").onclick=()=>window.open(gt(p[4]),"_blank")}
+P.forEach((p,i)=>{const b=document.createElement("button");b.textContent=p[0].replace(/[?!…,].*/,"").slice(0,16);b.onclick=()=>setSp(i);$("#spSel").append(b)});
+$("#spH").onclick=()=>say(P[spI][4]);
+function lcs(a,b){const m=Array.from({length:a.length+1},()=>Array(b.length+1).fill(0));for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)m[i][j]=a[i-1]===b[j-1]?m[i-1][j-1]+1:Math.max(m[i-1][j],m[i][j-1]);return m[a.length][b.length]}
+const an=s=>[...s.replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه")].filter(c=>c>="\u0621"&&c<="\u064A");
+function result(alts){S.set("sp",S.get("sp",0)+1);const t=an(P[spI][4]);let best=0;alts.forEach(x=>{best=Math.max(best,t.length?lcs(t,an(x))/t.length:0)});const pc=Math.round(best*100);
+if(pc>=75){addXP(15,"Ya batal! Perfect. +15 XP");$("#spR").textContent="Match "+pc+"% · Excellent, you sound like a local!"}else if(pc>=45){addXP(5,"Mni7! Close. +5 XP. Try once more.");$("#spR").textContent="Match "+pc+"% · Close! Listen again and polish it."}else{cheer("No worries, try again slowly.");$("#spR").textContent="Match "+pc+"% · Try again, a little slower."}}
+async function getMic(){if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){micHelp();return null}
+try{return await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){micHelp();return null}}
+function micHelp(){if(WX){modal("请在浏览器中打开","微信内置浏览器通常不支持麦克风。请点右上角“…”，选择“在浏览器中打开”，再点麦克风并允许权限。",[["知道了",()=>{}]]);return}
+if(inFrame)modal("Open the full page to use your mic","This preview window can’t show your browser’s permission pop-up. Open the page on its own, tap the mic, and choose <b>Allow</b> when Chrome asks.",[["Open full page",FULL,1],["Close",()=>{}]]);else modal("Microphone is blocked","Tap the lock icon beside the address bar → <b>Permissions → Microphone → Allow</b>, then reload and try again.",[["Close",()=>{}]])}
+function record(st){const b=$("#mic"),ch=[];mr=new MediaRecorder(st);mr.ondataavailable=e=>ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());b.classList.remove("rec");b.textContent="🎤";const url=URL.createObjectURL(new Blob(ch));$("#spA").innerHTML=`<div class="tip">Compare yourself with the real thing:</div><audio controls src="${url}"></audio>`;$("#spR").textContent="Recorded. Listen back, then tap Hear to compare.";addXP(5,"Good practice. +5 XP")};mr.start();b.classList.add("rec");b.textContent="⏹";$("#spR").textContent="Recording… tap again to stop."}
+function recog(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition,r=new SR();r.lang="ar-LB";r.maxAlternatives=3;$("#spR").textContent="Listening… say it now.";
+r.onresult=e=>result([...e.results[0]].map(a=>a.transcript));
+r.onerror=async e=>{if(e.error==="no-speech")$("#spR").textContent="I didn’t hear anything. Try again, closer to the mic.";else if(e.error==="not-allowed"||e.error==="service-not-allowed")micHelp();else if(e.error!=="aborted"){toast("Speech check unavailable ("+e.error+"). Switching to record and compare.");const st=await getMic();if(st)record(st)}};
+try{r.start()}catch(e){toast("Couldn’t start listening.")}}
+async function startMic(){if(mr&&mr.state==="recording"){mr.stop();return}
+const st=await getMic();if(!st)return;
+if(window.SpeechRecognition||window.webkitSpeechRecognition){st.getTracks().forEach(t=>t.stop());recog()}else record(st)}
+$("#mic").onclick=startMic;
+setSp(0);
+// ---- stories ----
+const ST=[["Coffee with Rami",[["Shu fi ma fi, Rami?","shoo fee ma fee","Rami, what’s up?","شو في ما في رامي؟"],["Ma fi shi, rawa2. W enta?","ma fee shee, ra-WA2. w EN-ta","Nothing much, chilling. And you?","ما في شي، رواق. وإنت؟"],["Ana kamen mni7. Bade ahweh.","a-na KA-men mnee-7. BA-de AH-weh","Me too, good. I want a coffee.","أنا كمان منيح. بدي قهوة"],["Tfaddal, 3ala 7esabi!","tfad-DAL, 3ala he-SA-bee","Go ahead, it’s on me!","تفضل، عحسابي"],["Yislamo ideik, habibi!","yis-LA-mo ee-DAYK, ha-BEE-bee","Bless your hands, my friend!","يسلمو إيديك حبيبي"]],"Who is paying for the coffee?",["Rami","Nobody","The waiter"],0],
+["The market bargain",[["Sabe7 el kheir! 2addesh hayda?","SA-be7 el kheer, ADD-esh HAY-da","Good morning! How much is this?","صباح الخير! قديش هيدا؟"],["Khamseen dolar.","kham-SEEN DOL-ar","Fifty dollars.","خمسين دولار"],["8ali ktir! Nezzel shwayy, habibi.","GHA-lee ktir, NEZ-zel SHWAY-y, ha-BEE-bee","Too expensive! Lower it a bit, my friend.","غالي كتير! نزل شوي حبيبي"],["Tayyeb, arba3een. Akher se3er!","TAY-yeb, ar-ba-3EEN. AKH-er SE-3er","Okay, forty. Final price!","طيب، أربعين. آخر سعر"],["Khalas, mni7! Merci!","kha-LASS, mnee-7. mer-SEE","Deal, good! Thanks!","خلص، منيح! مرسي"]],"What’s the final price?",["$30","$40","$50"],1],
+["Dinner at Teta’s",[["Sahtein, habibi!","sah-TAYN, ha-BEE-bee","Bless your meal, dear!","صحتين حبيبي"],["3a albik, Teta! Yislamo ideiki!","3a AL-bik, TAY-ta! yis-LA-mo ee-DAY-kee","Bless you too, Grandma! Bless your hands!","ع قلبك تيتا! يسلمو إيديكي"],["Kel kel! Ma 3am bte2kol shi!","kel kel, ma 3am bit-2OL shee","Eat, eat! You’re not eating anything!","كل كل! ما عم تاكل شي"],["Khalas, shbe3et ya Teta!","kha-LASS, shbe-3ET ya TAY-ta","Enough, I’m full, Grandma!","خلص، شبعت يا تيتا"],["La2! Fi 7alewiyyet kamen!","la2, fee ha-lew-WEE-yet KA-men","No! There’s dessert too!","لأ! في حلويات كمان"]],"What does Teta keep saying?",["Eat more","Go home","Do the dishes"],0]];
+$("#stories").append(...ST.map(([t,L,q,o,a],si)=>{const d=document.createElement("div");d.className="card";d.innerHTML=`<h2>${t}</h2><div class="tip">Tap a line to hear it.</div>`+L.map((l,i)=>`<div style="margin:12px 0"><div class="zh" data-z="${l[3]}" style="cursor:pointer;font-size:23px">${l[0]}</div><div class="py">${l[1]}</div><button data-e="${i}">Show English</button><div class="en" id="e${si}_${i}">${l[2]}</div></div>`).join("")+`<b>${q}</b><div>${o.map((x,i)=>`<button data-o="${i}">${x}</button>`).join("")}</div>`;
+d.onclick=e=>{const z=e.target.closest("[data-z]");if(z)say(z.dataset.z);if(e.target.dataset.e!==undefined)d.querySelector("#e"+si+"_"+e.target.dataset.e).classList.toggle("on");
+if(e.target.dataset.o!==undefined){if(+e.target.dataset.o===a){e.target.classList.add("ok");markList("sd",t);addXP(15,"Correct! You understood the story. +15 XP")}else{e.target.classList.add("bad");cheer("So close! Re-read and try again.")}}};return d}));
+// ---- arabizi 101 ----
+[["3","Deep throat “a”","3ayn · 3am","عين"],["7","Raspy “h”","7elo · 7abibi","حلو"],["2","Quick throat stop","rawa2 · 2addesh","رواق"],["5","Scratchy “kh”","5alas · 5obez","خلص"],["8","French-style “gh”","8ali · 8arib","غالي"],["6","Heavy “t”","6ayyeb · 6ab3an","طيب"]].forEach(([n,d,ex,a])=>{const b=document.createElement("button");b.innerHTML=`<b style="font:600 38px Jost">${n}</b><br><small>${d}</small><br><small class="py">${ex}</small>`;b.onclick=()=>say(a,.7);$("#nl").append(b)});
+[["Cava?","how are you"],["Merci","thanks"],["Bonjour / Bonsoir","hello (day / night)"],["Bravo","well done"],["Salut","hi / bye"],["Okay","okay"]].forEach(([a,b])=>{const e=document.createElement("span");e.className="chip";e.innerHTML=`<b>${a}</b> = ${b}`;$("#fr").append(e)});
+// ---- games ----
+function memory(el,pairs,win){let sel=null,done=0;el.innerHTML="";
+sh(pairs.flatMap((p,i)=>[{i,h:p.l,s:0,z:p.z},{i,h:p.r,s:1}])).forEach(o=>{const b=document.createElement("button");b.innerHTML=o.h;b.onclick=()=>{if(b.classList.contains("ok"))return;if(o.s===0&&o.z)say(o.z,.8);
+if(!sel){sel={o,b};b.classList.add("on");return}if(sel.b===b)return;
+if(sel.o.i===o.i&&sel.o.s!==o.s){b.className="ok";sel.b.className="ok";done++;sel=null;if(done===pairs.length)win()}else{sel.b.classList.remove("on");b.classList.add("bad");setTimeout(()=>b.classList.remove("bad"),500);sel=null}};el.append(b)})}
+function newP(){memory($("#mP"),sh(P.map((_,i)=>i)).slice(0,5).map(i=>({l:`<span class="zh" style="font-size:18px;line-height:1.3">${P[i][0]}</span><br><small class="py">${P[i][1]}</small>`,r:`<small>${P[i][2].replace(/ \(.*\)/,"")}</small>`,z:P[i][4]})),()=>addXP(20,"Perfect match. +20 XP"))}
+function newC(){memory($("#mC"),sh(RP.map((_,i)=>i)).slice(0,5).map(i=>({l:`<span class="zh" style="font-size:20px">${RP[i][0]}</span>`,r:`<b class="py" style="font-size:15px">${RP[i][2]}</b>`,z:RP[i][1]})),()=>addXP(20,"All matched. +20 XP"))}
+$("#mPR").onclick=newP;$("#mCR").onclick=newC;
+const SB=[[[["Bade","I want"],["ahweh","coffee"],["w","and"],["manoushe","manoushe"]],"I want a coffee and a manoushe","بدي قهوة ومنقوشة"],[[["Shu","what"],["fi","is there"],["ma","isn’t"],["fi","there"]],"What’s up?","شو في ما في"],[[["2addesh","how much"],["hayda","this"]],"How much is this?","قديش هيدا"],[[["8ali","expensive"],["ktir","very"],["nezzel","lower"],["shwayy","a little"]],"Too expensive, lower it a bit","غالي كتير نزل شوي"],[[["Wein","where"],["el","the"],["7ammem","bathroom"]],"Where’s the bathroom?","وين الحمام"],[[["Ma","no"],["fi","there is"],["mshekle","problem"]],"No problem","ما في مشكلة"],[[["Ana","I"],["mni7","good"],["enta","you"],["kif","how"]],"I’m good, how are you?","أنا منيح إنت كيف"],[[["Rawa2","chill"],["bas","just"],["3am","now"],["beshteghil","I work"]],"Chilling, just working","رواق بس عم بشتغل"]];
+let sbI=0,sbA=[];const zj=a=>a.map(y=>y[0]).join(" ");
+function sb(){const [w,e,ar]=SB[sbI];sbA=[];$("#sbE").textContent=e;$("#sbA").innerHTML="";$("#sbA").classList.remove("ok");$("#sbC").innerHTML="";
+sh(w).forEach(x=>{const b=document.createElement("button");b.innerHTML=`<span class="zh" style="font-size:20px">${x[0]}</span><br><small class="py">${x[1]}</small>`;b.style.borderRadius="18px";
+b.onclick=()=>{sbA.push(x);b.classList.add("hide");$("#sbA").innerHTML=zj(sbA);
+if(sbA.length===w.length){if(zj(sbA)===zj(w)){say(ar);$("#sbA").classList.add("ok");addXP(10,"You built it. +10 XP")}else cheer("Almost. Tap Reset and try again.")}};$("#sbC").append(b)})}
+$("#sbR").onclick=sb;$("#sbN").onclick=()=>{sbI=(sbI+1)%SB.length;sb()};
+const ND=[["The deep, throaty “a” in 3am (I’m doing it now)","3"],["The raspy “h” in 7elo (sweet)","7"],["The quick catch in your throat in rawa2","2"],["The scratchy “kh” in 5alas (done)","5"],["The French-style “gh” in 8ali (expensive)","8"],["The heavy “t” in 6ayyeb (okay)","6"]];let ndC=R(ND);
+function tn(){ndC=R(ND);$("#tnQ").textContent="Which number is "+ndC[0]+"?";$("#tnO").innerHTML="";["2","3","5","6","7","8"].forEach(n=>{const b=document.createElement("button");b.textContent=n;b.style.fontSize="26px";b.onclick=()=>{if(n===ndC[1]){b.classList.add("ok");addXP(5,"Sharp! +5 XP");setTimeout(tn,900)}else{b.classList.add("bad");cheer("Not that one, try again.")}};$("#tnO").append(b)})}
+function qz(){const i=Math.floor(Math.random()*P.length),o=sh([i,...sh(P.map((_,k)=>k).filter(k=>k!==i)).slice(0,3)]);$("#qz").innerHTML=`<div class="zh">${P[i][0]}</div><div class="py">${P[i][1]}</div>`;o.forEach(j=>{const b=document.createElement("button");b.textContent=P[j][2];b.style.cssText="display:block;width:100%;text-align:left;white-space:normal";b.onclick=()=>{if(j===i){b.classList.add("ok");addXP(5,"Correct. +5 XP");setTimeout(qz,800)}else{b.classList.add("bad");cheer("Not quite, try another.")}};$("#qz").append(b)})}
+// ---- lab ----
+const on=(id,f)=>{const e=$("#"+id);if(e)e.onclick=f};
+let lm="reply",lI=-1,lF=false,rk=S.get("rk",[]);
+function knownR(i){if(!rk.includes(i)){rk.push(i);S.set("rk",rk)}}
+function nextL(){if(lm==="reply"||lm==="quiz"){const all=RP.map((_,i)=>i),u=all.filter(i=>!rk.includes(i));lI=R(u.length?u:all)}else lI=(lI+1)%(lm==="facts"?FF:JK).length;lF=false;renderL()}
+function renderL(){const b=$("#chBody");
+if(lm==="reply"){const r=RP[lI];b.innerHTML=`<div class="card" style="text-align:center"><div class="cap">Someone says</div><div class="zh" style="font-size:40px;margin:6px 0">${r[0]}</div><div class="tip">${r[4]}</div>${lF?`<div class="cap" style="margin-top:14px">You reply</div><div class="zh" style="font-size:30px;color:var(--deep);margin:6px 0">${r[2]}</div><div class="tip" style="text-align:left;margin-top:8px"><b>Why?</b> ${r[5]}</div>`:'<div class="tip" style="margin-top:10px">Can you remember the reply?</div>'}<div><button id="lH">${ic("spk")}Hear</button>${lF?"":'<button class="pri" id="lR">Reveal reply</button>'}</div>${lF?'<div><button id="lA">Again later</button><button class="pri" id="lK">I know it</button></div>':""}<div class="tip" style="margin-top:8px">${rk.length} of ${RP.length} replies learned</div></div>`;
+on("lH",()=>say(lF?r[3]:r[1],.8));on("lR",()=>{lF=true;renderL()});on("lA",nextL);on("lK",()=>{knownR(lI);addXP(5,"Reply learned. +5 XP");nextL()});return}
+if(lm==="facts"){const f=FF[lI];b.innerHTML=`<div class="card"><div class="cap">${f[2]}</div><h2 style="font-size:28px;margin:8px 0">${f[0]}</h2>${lF?`<p>${f[1]}</p>`:""}<div>${lF?`<button id="lH">${ic("spk")}Hear the word</button><button class="pri" id="lN">Next fact</button>`:'<button class="pri" id="lR">Tell me</button>'}</div><div class="tip" style="margin-top:8px">${lI+1} of ${FF.length}</div></div>`;
+on("lR",()=>{lF=true;markList("ff",lI);renderL();addXP(2,"Now you know. +2 XP")});on("lH",()=>say(f[3],.7));on("lN",nextL);return}
+if(lm==="jokes"){const j=JK[lI];b.innerHTML=`<div class="card"><div class="cap">Joke ${lI+1} of ${JK.length}</div><h2 style="font-size:28px;margin:8px 0">${j[0]}</h2>${lF?`<p style="font-size:18px"><b>${j[1]}</b></p><div class="tip">Say it yourself:</div><div class="zh" style="font-size:26px;color:var(--deep)">${j[2]}</div><div class="tip">${j[3]}</div>`:""}<div>${lF?`<button id="lH">${ic("spk")}Hear</button><button class="pri" id="lN">Next joke</button>`:'<button class="pri" id="lR">Punchline</button>'}</div></div>`;
+on("lR",()=>{lF=true;markList("jk",lI);renderL();addXP(2,"Ha! +2 XP")});on("lH",()=>say(j[4],.8));on("lN",nextL);return}
+const r=RP[lI],d=sh(RP.map((_,i)=>i).filter(i=>i!==lI)).slice(0,3);
+b.innerHTML=`<div class="card"><div class="cap">Someone says</div><div class="zh" style="font-size:36px;margin:6px 0">${r[0]}</div><div class="tip">${r[4]}</div><div class="tip" style="margin:10px 0 4px">Pick the reply:</div><div id="chO"></div></div>`;
+sh([lI,...d]).forEach(i=>{const k=document.createElement("button");k.textContent=RP[i][2];k.style.cssText="display:block;width:100%;text-align:left;white-space:normal";k.onclick=()=>{if(i===lI){k.classList.add("ok");knownR(i);say(RP[i][3],.8);addXP(3,"Correct. +3 XP");setTimeout(nextL,1100)}else{k.classList.add("bad");cheer("Not quite, try another.")}};$("#chO").append(k)})}
+$("#chMode").onclick=e=>{const m=e.target.dataset.m;if(!m)return;lm=m;lI=-1;document.querySelectorAll("#chMode button").forEach(x=>x.className=x.dataset.m===m?"on":"");nextL()};
+// ---- profiles ----
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEYS=["xp","learned","rk","ff","jk","sd","sp","streak","dxp"],COLS=["#d9202b","#0b7a43","#13a15b","#a4161f","#065f33","#e8505b"];
+const profs=()=>S.get("@profiles",[]),cur=()=>profs().find(p=>p.id===PID)||{id:"",name:"Guest",color:"#0b7a43",pin:""};
+const rawXP=id=>{try{return JSON.parse(localStorage.getItem(id+":xp"))||0}catch(e){return 0}};
+async function hp(p){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("lebnene:"+p));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){return"x"+btoa(p)}}
+const av=(p,z)=>`<div class="av" style="background:${p.color};${z?`width:${z}px;height:${z}px;font-size:${Math.round(z*.44)}px`:""}">${esc((p.name||"?")[0].toUpperCase())}</div>`;
+function setGreet(){const h=new Date().getHours(),n=PID?cur().name:"";$("#greet").innerHTML=(h<12?"Sabe7 el kheir":h<18?"Marhaba":"Masa2 el kheir")+(n?" "+esc(n):"")+",<br><em>yalla net3allam.</em>"}
+function who(){const p=cur();["who","who2"].forEach(id=>{$("#"+id).innerHTML=av(p,28)+"<span>"+esc(p.name)+"</span>"})}
+$("#who").onclick=$("#who2").onclick=()=>go("prog");
+function showLogin(){$("#login").style.display="block";renderLogin()}
+function renderLogin(){const ps=profs(),g=$("#lprofiles");$("#lform").style.display="none";g.style.display="grid";$("#lt").textContent=ps.length?"Who’s learning today?":"Create your profile";g.innerHTML="";
+ps.forEach(p=>{const b=document.createElement("button");b.className="pcard";b.innerHTML=av(p)+"<b>"+esc(p.name)+"</b><small class='tip'>Level "+(Math.floor(rawXP(p.id)/60)+1)+(p.pin?" · PIN":"")+"</small>";b.onclick=()=>p.pin?askPin(p):enter(p.id);g.append(b)});
+const a=document.createElement("button");a.className="pcard";a.innerHTML='<div class="av" style="background:#fff;color:var(--ac);border:2px dashed var(--ac)">+</div><b>Add a learner</b>';a.onclick=newForm;g.append(a);if(!ps.length)newForm()}
+function newForm(){$("#lprofiles").style.display="none";const f=$("#lform");f.style.display="block";let col=COLS[0];
+f.innerHTML=`<h2>New learner</h2><input id="fn" maxlength="18" placeholder="Your name" autocomplete="off"><div class="tip" style="margin-top:8px">Pick a color</div><div class="sws" id="fsw">${COLS.map((c,i)=>`<button data-c="${c}" class="${i?"":"on"}" style="background:${c}"></button>`).join("")}</div><input id="fp" maxlength="4" inputmode="numeric" placeholder="4-digit PIN (optional)" autocomplete="off"><div><button class="pri" id="fc">Create profile</button>${profs().length?'<button id="fb">Back</button>':""}</div><div class="tip" id="fe" style="color:var(--verm)"></div>`;
+$("#fsw").onclick=e=>{const c=e.target.dataset.c;if(!c)return;col=c;document.querySelectorAll("#fsw button").forEach(x=>x.className=x.dataset.c===c?"on":"")};
+on("fb",renderLogin);
+$("#fc").onclick=async()=>{const n=$("#fn").value.trim(),pin=$("#fp").value.trim();if(!n){$("#fe").textContent="Please type your name.";return}if(pin&&!/^\d{4}$/.test(pin)){$("#fe").textContent="A PIN is 4 digits, or leave it empty.";return}
+const ps=profs(),first=!ps.length,id="p"+Date.now().toString(36);ps.push({id,name:n,color:col,pin:pin?await hp(pin):""});S.set("@profiles",ps);
+if(first)KEYS.forEach(k=>{try{const v=localStorage.getItem(k);if(v!==null)localStorage.setItem(id+":"+k,v)}catch(e){}});enter(id)}}
+function askPin(p){$("#lprofiles").style.display="none";const f=$("#lform");f.style.display="block";
+f.innerHTML=`${av(p)}<h2 style="margin-top:8px">${esc(p.name)}</h2><input id="pi" maxlength="4" inputmode="numeric" type="password" placeholder="Enter your PIN" autocomplete="off"><div><button class="pri" id="pu">Unlock</button><button id="pb">Back</button></div><div class="tip" id="pe" style="color:var(--verm)"></div>`;
+const t=async()=>{if(await hp($("#pi").value.trim())===p.pin)enter(p.id);else{$("#pe").textContent="That PIN doesn’t match.";$("#pi").value="";f.classList.remove("shk");void f.offsetWidth;f.classList.add("shk")}};
+$("#pu").onclick=t;$("#pb").onclick=renderLogin;$("#pi").onkeydown=e=>{if(e.key==="Enter")t()};$("#pi").focus()}
+function enter(id){PID=id;S.set("@active",id);try{sessionStorage.setItem("unlocked",id)}catch(e){}
+xp=S.get("xp",0);learned=S.get("learned",[]);rk=S.get("rk",[]);lI=-1;$("#login").style.display="none";who();setGreet();stats();render();nextL();renderProg();go("today");cheer(R(["Ahlan "+cur().name+"! Ready for a few minutes?","Welcome back, "+cur().name+". Yalla!"]))}
+function logout(){S.set("@active","");try{sessionStorage.removeItem("unlocked")}catch(e){}PID="";showLogin()}
+function renderProf(){const p=cur();$("#prof").innerHTML=`<div style="display:flex;align-items:center;gap:14px">${av(p,56)}<div style="flex:1"><b style="font:500 26px 'Cormorant Garamond',serif">${esc(p.name)}</b><div class="tip">Level ${Math.floor(xp/60)+1} · ${xp} XP</div></div></div><div><button id="pSw">Switch learner</button><button id="pLo">Log out</button><button id="pPn">${p.pin?"Change PIN":"Add a PIN"}</button><button id="pDl">Delete profile</button></div>`;
+on("pSw",showLogin);on("pLo",logout);
+on("pPn",()=>modal(p.pin?"Change PIN":"Add a PIN","Choose 4 digits. It’s asked when you open the site. This keeps friends out of your profile on a shared phone; it isn’t bank-grade security.<input id=\"np\" maxlength=\"4\" inputmode=\"numeric\" placeholder=\"4 digits (empty removes it)\" autocomplete=\"off\">",[["Save",async()=>{const v=$("#np").value.trim();if(v&&!/^\d{4}$/.test(v)){toast("A PIN is 4 digits.");return}const ps=profs();ps.find(x=>x.id===PID).pin=v?await hp(v):"";S.set("@profiles",ps);renderProf();toast(v?"PIN saved":"PIN removed")},1],["Cancel",()=>{}]]));
+on("pDl",()=>modal("Delete "+p.name+"?","This removes this learner’s progress from this device. It can’t be undone.",[["Delete",()=>{KEYS.forEach(k=>{try{localStorage.removeItem(PID+":"+k)}catch(e){}});S.set("@profiles",profs().filter(x=>x.id!==PID));logout()},1],["Keep",()=>{}]]))}
+function renderBoard(){const ps=profs().map(p=>({p,x:rawXP(p.id)})).sort((a,b)=>b.x-a.x),m=Math.max(1,...ps.map(o=>o.x));
+$("#board").innerHTML=ps.length>1?ps.map((o,i)=>`<div class="card" style="margin:8px 0;padding:12px;display:flex;align-items:center;gap:12px">${av(o.p,40)}<div style="flex:1"><b>${esc(o.p.name)}${o.p.id===PID?" (you)":""}</b><div class="tip">Level ${Math.floor(o.x/60)+1} · ${o.x} XP</div><div class="bar" style="max-width:none;margin-top:6px;background:var(--mist)"><i style="width:${o.x/m*100}%"></i></div></div><div class="zh" style="font-size:22px">${i+1}</div></div>`).join(""):'<div class="tip">Add another learner to see a friendly leaderboard here.</div>'}
+function code(){const o={v:1,n:cur().name,c:cur().color,d:{}};KEYS.forEach(k=>{o.d[k]=S.get(k,null)});return btoa(unescape(encodeURIComponent(JSON.stringify(o))))}
+on("ex",()=>{const c=code();$("#code").value=c;try{navigator.clipboard.writeText(c).then(()=>toast("Code copied. Paste it on your other device."),()=>toast("Select the code above and copy it."))}catch(e){toast("Select the code above and copy it.")}});
+on("im",()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("#code").value.trim()))));if(o.v!==1||!o.d)throw 0;const ps=profs(),id="p"+Date.now().toString(36),nm=String(o.n||"Friend").slice(0,18)+(ps.some(p=>p.name===o.n)?" (2)":"");
+ps.push({id,name:nm,color:COLS.includes(o.c)?o.c:COLS[1],pin:""});S.set("@profiles",ps);KEYS.forEach(k=>{if(o.d[k]!==null&&o.d[k]!==undefined)localStorage.setItem(id+":"+k,JSON.stringify(o.d[k]))});enter(id);toast("Progress restored")}catch(e){toast("That code doesn’t look right.")}});
+function boot(){if(PID){who();setGreet()}else showLogin()}
+// ---- progress ----
+function renderProg(){renderProf();renderBoard();const st=S.get("streak",{n:0}),ff=S.get("ff",[]),jk=S.get("jk",[]),sd=S.get("sd",[]),el=$("#progBody");
+const T=(n,l)=>`<div class="card" style="text-align:center;margin:0;padding:12px"><div class="zh" style="font-size:28px;line-height:1.2">${n}</div><div class="tip">${l}</div></div>`;
+const none=t=>`<div class="tip">${t}</div>`;
+el.innerHTML=`<div class="grid" style="margin:10px 0">${T(Math.floor(xp/60)+1,"Level")}${T(xp,"XP")}${T(st.n,"Day streak")}${T(learned.length+"/"+P.length,"Phrases")}${T(rk.length+"/"+RP.length,"Replies")}${T(ff.length+"/"+FF.length,"Fun facts")}${T(jk.length+"/"+JK.length,"Jokes")}${T(sd.length+"/"+ST.length,"Stories")}${T(S.get("sp",0),"Speaking tries")}</div>
+<h2 style="margin-top:22px">Phrases I know</h2>${learned.length?learned.map(i=>`<div class="card"><div class="zh" style="font-size:24px">${P[i][0]}</div><div class="py">${P[i][1]}</div><div class="tip">${P[i][2]}</div><button data-say="${P[i][4]}">Hear</button></div>`).join(""):none("Nothing yet. Tap “Mark as known” on a phrase in Today.")}
+<h2 style="margin-top:22px">Replies I know</h2>${rk.length?rk.map(i=>`<div class="card"><div class="tip">${RP[i][0]}</div><div class="zh" style="font-size:24px;color:var(--deep)">${RP[i][2]}</div><button data-say="${RP[i][3]}">Hear</button></div>`).join(""):none("Nothing yet. Try Say &amp; reply in the Lab.")}
+<h2 style="margin-top:22px">Fun facts I’ve collected</h2>${ff.length?ff.map(i=>`<div class="tip" style="font-size:15px">• ${FF[i][0]}</div>`).join(""):none("Nothing yet. Open Fun facts in the Lab.")}
+<h2 style="margin-top:22px">Stories</h2>${ST.map(x=>`<div class="tip" style="font-size:15px">${sd.includes(x[0])?"✓":"○"} ${x[0]}</div>`).join("")}`}
+$("#progBody").onclick=e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say,.8)};
+$("#cnt").style.cursor="pointer";$("#cnt").onclick=()=>go("prog");
+render();stats();newP();newC();sb();tn();qz();nextL();
+const hr=new Date().getHours();setGreet();$("#date").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
+ridge(3,175,110,"#cfe8d9",120,.9);ridge(7,218,90,"#a8d4bc",80,.95);ridge(11,258,60,"#eef7f1",50,1);
+[["chars","Lebanon Lab","book","Replies, facts and jokes"],["speak","Say it","mic","Pronunciation practice"],["story","Stories","book","Read and listen"],["games","Play","star","Games and challenges"]].forEach(([id,t,i,d])=>{const b=document.createElement("button");b.className="tile";b.innerHTML=`${ic(i)}<b>${t}</b><small>${d}</small>`;b.onclick=()=>go(id);$("#tiles").append(b)});
+go("today");
+// ---- language: English / 中文 ----
+/*Z-DATA-START*/
+const ZP=[["你好吗？（对男生说）","对女生说“Kifik”。“Cava”来自法语 ça va。黎巴嫩人会在一句话里混用阿拉伯语、法语和英语。"],["我很好，你呢？","Mni7 = 好。对女生说：“enti kif?”。7 是从喉咙发出的沙哑“h”音。"],["悠闲着呢，就是在工作","Rawa2 = 平静、放松。动词前的 3am 表示“正在做”。"],["最近怎么样？","字面意思是“有什么、没什么？”，最经典的打招呼方式。最佳回答：“Ma fi shi”（没什么特别的）。"],["走吧 / 快点 / 好啦，拜拜！","最实用的黎巴嫩词。来自“ya Allah”，可表示来吧、走吧、快点，也可以是友好的告别，有点像中文的“走起”。"],["亲爱的（对男生 / 对女生）","对朋友、家人、出租车司机和店主都能说，不带浪漫意味。"],["就是说…… / 那个…… / 一般般","黎巴嫩人几乎每句话都带一个 ya3ni，用来争取思考时间，有点像中文的“那个”“就是”。"],["真的吗！/ 我发誓！","是“以真主之名”的缩写。八卦时配上瞪大的眼睛：“Walla?!”"],["太好了！/ 真酷！","ktir = 很，7elo = 甜、好看、好。想更强烈就说“ktir ktir”。"],["我没听懂，请慢点再说一遍","3eed = 重复，shwayy = 一点点。你肯开口，朋友们会很开心。"],["我要一杯咖啡和一块曼奇什（黎巴嫩饼）","Bade = 我想要。后面接任何名词都行：bade mayy（水）、bade fatoush（法图什沙拉）。"],["这个多少钱？","2 是喉咙里的一个短促停顿（黎巴嫩人把“q”音弱化了）。指阴性事物时说“hayde”。"],["太贵了！便宜一点","8 表示 gh 音，像法语的 r。砍价时记得笑一笑。"],["洗手间在哪？","Wein = 哪里。Hammem 字面意思是“浴室”。"],["没问题","也可以说“mashi el 7al”，字面意思是“情况在走”，也就是“行得通”。"],["天好热啊！","“Shob”是黎巴嫩人形容夏季酷热的词。抱怨天气和堵车一样，是全民运动。"],["请 / 请进 / 请随意用","一个词就体现黎巴嫩人的热情好客。每次上菜你都会听到。"],["真丢人！（开玩笑）","对朋友笑着说。“Shoum”是倒霉的意思。别对刚认识的人这么说。"],["爱死你了！","字面意思是“你会把我埋了”：你太可爱了，我受不了。最黎巴嫩的夸奖。"],["够了！/ 好了！/ 行吧！","Khalas = 完了。可以用来结束争论、晚餐和通话。"]];
+const ZRP=[["饭前或饭后说。你回答“在你心上”。","字面意思是“两份健康”：祝你加倍健康，有点像中文的“慢用”。回答的“3a albak”（对男生）或“3a albik”（对女生）意思是“在你心上”，也就是：愿你也一样安好。每个黎巴嫩饭桌上都能听到。"],["你好！你要回一个双倍的问候。","黎巴嫩人常用双数形式回应问候（“marhabteen” = 两个你好）。意思是：我要回你更多。"],["早上好！你回“光明的早晨”。","问候像一场友善的小比赛。对方祝你“美好的早晨”，你回“光明的早晨”。晚上“Masa2 el kheir”要回“Masa2 el noor”。"],["愿你的双手平安！对做饭或帮忙的人说。","活是你的手干的，所以谢谢你的手。回答的意思是“愿真主保你平安”。做饭、帮忙，甚至漂亮的足球传球都能用。"],["辛苦了！对正在工作的人说。","对服务员、理发师、在学习的朋友都可以说，类似中文的“辛苦了”。意思是“愿真主赐你健康”，回答把同样的祝福还给对方。"],["理发或洗澡后说。","意想不到吧：黎巴嫩人会在你理发或洗完澡后向你道贺。来自“ni3me”，即恩惠、舒适。回答：“愿真主赐福于你。”"],["恭喜！你用祝福回应。","“3a2bellak”意思是“愿下一个轮到你”。在婚礼、毕业典礼和乔迁时你都会听到，尤其是单身的时候。做好心理准备。"],["欢迎回来！有人旅行归来时说。","字面意思是“感谢真主，你平安”。朋友落地或病愈时都可以说，类似中文的“平安回来就好”。"],["欢迎！你进门时主人会说。","“Ahlan”（家人）加“sahlan”（轻松）：你就像回到家，一切都会顺利。主人说，你回“ahlein fik”。"],["为你什么都行！（字面：愿你的眼睛受尊敬）","眼睛最珍贵，所以你承诺要尊重它：一种暖心的“当然，我的荣幸”。回答：“愿真主保佑你。”"]];
+const ZFF=[["黎巴嫩人为什么说“Yalla”？","它来自“ya Allah”（哦，真主）。慢慢缩短成一个词，意思是来吧、走吧、快点、好的，甚至再见。"],["为什么“shu”表示“什么”？","“Shu”是一个更长的古阿拉伯语短语的缩写，意思是“什么东西”。黎巴嫩人喜欢短词。"],["为什么大家都说“bade”？","“Bade”（我想要）通常被认为来自更古老的“bi-widdi”，意思是“在我的心愿里”。后面可接任何名词：bade ahweh，bade mayy（水）。"],["为什么黎巴嫩人用 2 代替“q”？","在许多黎巴嫩口音里，古典的“q”音弱化成喉咙里的一个短促停顿。所以“qaddesh”变成 2addesh，“qalb”（心）变成 2alb。这就是 Arabizi 用 2 的原因。"],["黎巴嫩阿拉伯语里为什么有法语？","从1920年代到1940年代，法国托管黎巴嫩，法语留在了学校、饮食和日常谈话里。所以你会在阿拉伯语句子中间听到 merci、bonjour、bravo 和 cava。"],["“Bible（圣经）”这个词从哪里来？","来自古代黎巴嫩港口城市朱拜勒（Byblos）。它曾经贸易纸莎草，希腊语中的“书”与这座城市的名字有关。朱拜勒也是世界上持续有人居住的最古老城市之一。"],["谁传播了最早的字母之一？","腓尼基人，他们住在今天的黎巴嫩海岸。他们的字母是希腊字母和拉丁字母的祖先。"],["黎巴嫩官方承认多少个宗教教派？","十八个。这也是黎巴嫩假日这么多、特色美食这么多、午餐桌上友好争论这么多的原因之一。"],["海外的黎巴嫩人比国内还多吗？","据大多数估计，是的。海外侨民被认为比国内人口更多。仅巴西据说就有数百万黎巴嫩裔。"],["黎巴嫩的地理有什么特别之处？","黎巴嫩常被描述为中东唯一没有沙漠的国家。冬天你可以在黎巴嫩山滑雪，当天还能赶到地中海。"],["巴勒贝克的石头有多大？","巴勒贝克罗马神庙里有一块石头据估计重约1000吨。人们至今仍在争论它到底是怎么被搬动的。"],["为什么 Arabizi 里要写 3 和 7？","早期手机和聊天软件的键盘上没有阿拉伯字母，人们就借用长得像的数字。3 像翻转的“ayn”，7 像“7a”。这种写法传遍了整个阿拉伯语世界。"]];
+const ZJK=[["为什么黎巴嫩人在贝鲁特堵车时从不迷路？","因为车根本不动。他们永远清楚自己在哪儿。","堵车了！"],["黎巴嫩妈妈问“Shbe3et?”（吃饱了吗？）你怎么回答？","没用的。她已经在给你添饭了。","吃饱了吗？"],["你朋友说“Khamas da2a2i2”（五分钟）。到底是多久？","够你点第二杯咖啡了。","我来了！"],["怎么知道黎巴嫩婚礼开始了？","没人准时，大家都在拥抱，而且每个人都会听到“3a2bellak!”","愿下一个轮到你！"],["为什么黎巴嫩人一口气说“Hi, kifak, cava?”？","三种语言，一句问候，零承诺。","嗨，你好吗？"],["怎么称呼准时到的黎巴嫩人？","游客。","对不起，我迟到了！"],["为什么客人为一顿“简单晚餐”带了15道菜？","因为在黎巴嫩，“简单”的意思是够20个人吃。","好多吃的！"]];
+const ZST=[["和 Rami 喝咖啡",["Rami，最近怎么样？","没什么，悠闲着呢。你呢？","我也挺好。我想要一杯咖啡。","请随意，我请客！","谢谢你，朋友！（直译：愿你的手平安）"],"谁付咖啡钱？",["Rami","没人","服务员"]],["市场砍价",["早上好！这个多少钱？","五十美元。","太贵了！便宜一点，朋友。","好吧，四十。最后价！","成交，太好了！谢谢！"],"最后的价格是多少？",["$30","$40","$50"]],["在 Teta（奶奶）家吃晚饭",["慢用，亲爱的！","也祝你安康，奶奶！谢谢你的手艺！","吃，吃！你什么都没吃！","够了，我饱了，奶奶！","不行！还有甜点呢！"],"Teta 一直在说什么？",["多吃点","回家","洗碗"]]];
+const ZSB=["我想要一杯咖啡和一块曼奇什","最近怎么样？","这个多少钱？","太贵了，便宜一点","洗手间在哪？","没问题","我很好，你呢？","悠闲着呢，就是在工作"];
+const ZND=["3am（我正在做）里喉咙深处的“啊”音","7elo（甜、好）里沙哑的“h”音","rawa2 里喉咙的短促停顿","5alas（完了）里刺啦的“kh”音","8ali（贵）里法语式的“gh”音","6ayyeb（好的）里厚重的“t”音"];
+/*Z-DATA-END*/
+const ZH={"Yalla Lebnene":"Yalla Lebnene · 黎巴嫩语","yalla net3allam.":"yalla net3allam（一起来学吧）。","Welcome back. A few minutes today is plenty.":"欢迎回来。今天学几分钟就很棒。","Daily goal":"每日目标","Three for today":"今日三句","Real Lebanese · what friends actually say":"地道黎巴嫩语 · 朋友之间真正在说的话","Keep going":"继续学习","Phrase library":"短语库","Little stories":"小故事","Tap a line to hear it · 👀 reveals English":"点击每一行即可听发音","Say it back":"跟读练习","Pronunciation practice":"发音练习","Pick a phrase, listen, then tap the mic and say it.":"选一句，先听，再点麦克风跟着说。",
+"Hear":"听","Slow":"慢速","Listen online":"在线收听","Say it":"跟读","Real-life clips":"真实视频","Mark as known":"标记为已会","Learned ✓":"已学会 ✓","Close":"关闭","Save":"保存","Cancel":"取消","Delete":"删除","Keep":"保留","Back":"返回",
+"Today":"今天","Phrases":"短语","Lab":"实验室","Lebanon Lab":"黎巴嫩实验室","Speak":"口语","Stories":"故事","Play":"游戏","Games":"游戏","Progress":"进度","Me":"我的","Replies, facts and jokes":"回应、趣闻和笑话","Read and listen":"边读边听","Games and challenges":"游戏与挑战",
+"Replies · fun facts · jokes":"回应 · 趣闻 · 笑话","Say & reply":"说与回","Fun facts":"趣闻","Jokes":"笑话","Reply quiz":"回应测验","Someone says":"对方说","You reply":"你回答","Why?":"为什么？","Can you remember the reply?":"你还记得怎么回吗？","Reveal reply":"显示回应","Again later":"稍后再练","I know it":"我会了","Tell me":"告诉我","Hear the word":"听这个词","Next fact":"下一条","Punchline":"揭晓笑点","Next joke":"下一个笑话","Say it yourself:":"你也来说一遍：","Pick the reply:":"选出正确的回应：","Why we say it":"为什么这么说","Sounds":"发音","Language":"语言","Lebanon":"黎巴嫩",
+"Phrase match":"短语配对","Match the Lebanese phrase to its meaning. Tap two cards.":"把黎巴嫩短语和意思配对。点两张卡片。","New round":"新一轮","Reply match":"回应配对","Someone says it… what do you answer?":"别人这样说……你该怎么回？","Sentence builder":"造句","Tap the words in the right order.":"按正确顺序点单词。","Reset":"重置","Next →":"下一个 →","Number decoder":"数字解码","Speed quiz":"速答测验",
+"My progress":"我的进度","Everything you’ve learned so far":"你目前学到的一切","Friends on this device":"本设备上的朋友","Take your progress with you":"带着进度走","Profiles live on this device. To continue on another phone, copy your code here and restore it there.":"学习档案保存在本设备上。要在另一部手机继续，请在这里复制代码，然后在那边恢复。","Copy my code":"复制我的代码","Restore from code":"用代码恢复","Your progress code appears here. Paste a code here to restore it.":"你的进度代码会显示在这里。把代码粘贴到这里即可恢复。","Settings":"设置","Sound & microphone":"声音与麦克风","Test sound":"测试声音","Open full page":"打开完整页面",
+"Arabizi 101":"Arabizi 入门","Reading Lebanese in numbers":"用数字读写黎巴嫩语","The number letters":"数字字母","Lebanese chat uses numbers for sounds English doesn’t have. Tap to hear.":"黎巴嫩人聊天时用数字表示英语里没有的音。点一下听发音。","Franglais, the Lebanese way":"黎巴嫩式法英混用","Lebanese mix Arabic, French and English in one sentence. These are safe to borrow.":"黎巴嫩人常在一句话里混用阿拉伯语、法语和英语。这些词可以放心借用。","Mini grammar":"迷你语法","+ noun = I want.":"+ 名词 = 我想要。","+ verb = I’m doing it right now.":"+ 动词 = 我正在做。","= not.":"= 不。","= you (to a guy / to a girl).":"= 你（对男生 / 对女生）。","on the end = your (guy / girl).":"加在词尾 = 你的（男 / 女）。","Small steps, every day":"每天进步一点点",
+"Deep throat “a”":"喉底的“啊”音","Raspy “h”":"沙哑的“h”（像用力哈气）","Quick throat stop":"喉头一顿","Scratchy “kh”":"刺啦的“kh”","French-style “gh”":"法语式“gh”（像法语的 r）","Heavy “t”":"厚重的“t”（舌位靠后）","= how are you":"= 你好吗","= thanks":"= 谢谢","= hello (day / night)":"= 你好（白天 / 夜晚）","= well done":"= 干得好","= hi / bye":"= 嗨 / 再见","= okay":"= 好的",
+"Who’s learning today?":"今天谁来学习？","Create your profile":"创建你的档案","Add a learner":"添加学习者","New learner":"新学习者","Your name":"你的名字","Pick a color":"选一个颜色","4-digit PIN (optional)":"4位密码（可选）","Create profile":"创建档案","Please type your name.":"请输入名字。","A PIN is 4 digits, or leave it empty.":"密码是4位数字，也可以留空。","Enter your PIN":"输入你的密码","Unlock":"解锁","That PIN doesn’t match.":"密码不正确。","Profiles stay on this device, so friends can each track their own progress.":"学习档案保存在本设备上，朋友们可以各自记录自己的进度。","Switch learner":"切换学习者","Log out":"退出登录","Change PIN":"修改密码","Add a PIN":"设置密码","Delete profile":"删除档案","Choose 4 digits. It’s asked when you open the site. This keeps friends out of your profile on a shared phone; it isn’t bank-grade security.":"选择4位数字。每次打开网站时会询问。它能防止朋友在共用手机上查看你的档案，但不是银行级别的安全保护。","4 digits (empty removes it)":"4位数字（留空则删除）","This removes this learner’s progress from this device. It can’t be undone.":"这将从本设备删除该学习者的进度，且无法撤销。","PIN saved":"密码已保存","PIN removed":"密码已移除","A PIN is 4 digits.":"密码是4位数字。","Code copied. Paste it on your other device.":"代码已复制。到另一台设备上粘贴即可。","Select the code above and copy it.":"请选中上面的代码并复制。","Progress restored":"进度已恢复","That code doesn’t look right.":"这个代码似乎不对。","Add another learner to see a friendly leaderboard here.":"再添加一位学习者，这里就会出现友谊排行榜。",
+"Phrases I know":"我会的短语","Replies I know":"我会的回应","Fun facts I’ve collected":"我收集的趣闻","Level":"等级","XP":"经验","Day streak":"连续天数","Replies":"回应","Speaking tries":"跟读次数","Nothing yet. Tap “Mark as known” on a phrase in Today.":"还没有。在“今天”里点短语上的“标记为已会”。","Nothing yet. Try Say & reply in the Lab.":"还没有。去实验室试试“说与回”。","Nothing yet. Open Fun facts in the Lab.":"还没有。去实验室打开“趣闻”。",
+"Show English":"显示中文","Tap a line to hear it.":"点一行即可听发音。","Compare yourself with the real thing:":"和标准发音对比一下：","Recorded. Listen back, then tap Hear to compare.":"已录音。回放后点“听”对比标准发音。","Recording… tap again to stop.":"正在录音……再点一次停止。","Listening… say it now.":"正在听……现在说吧。","I didn’t hear anything. Try again, closer to the mic.":"没听到声音。靠近麦克风再试一次。","Couldn’t start listening.":"无法开始收听。","Couldn’t play audio. Check your internet connection.":"无法播放音频，请检查网络连接。","Sound: online voice ✓":"声音：在线语音 ✓","Sound: this device’s voice ✓":"声音：本设备语音 ✓","Device Arabic voice found.":"已找到设备上的阿拉伯语语音。","Tap Test sound to check your audio.":"点“测试声音”检查音频。",
+"Excellent, you sound like a local!":"太棒了，你说得像当地人！","Close! Listen again and polish it.":"很接近了！再听一遍，打磨一下。","Try again, a little slower.":"再试一次，慢一点。","Ya batal! Perfect. +15 XP":"Ya batal！（真英雄！）太完美了。+15 经验","Mni7! Close. +5 XP. Try once more.":"Mni7！很接近了。+5 经验。再试一次。","No worries, try again slowly.":"别担心，慢慢再试一次。","Good practice. +5 XP":"练得不错。+5 经验","Correct! You understood the story. +15 XP":"答对了！你读懂了这个故事。+15 经验","So close! Re-read and try again.":"差一点！再读一遍，再试试。","Perfect match. +20 XP":"配对完美。+20 经验","All matched. +20 XP":"全部配对成功。+20 经验","You built it. +10 XP":"你造对了。+10 经验","Almost. Tap Reset and try again.":"差一点。点“重置”再试一次。","Sharp! +5 XP":"眼力不错！+5 经验","Not that one, try again.":"不是这个，再试试。","Not quite, try another.":"不太对，换一个试试。","Correct. +5 XP":"答对了。+5 经验","Correct. +3 XP":"答对了。+3 经验","Reply learned. +5 XP":"学会一个回应。+5 经验","Now you know. +2 XP":"现在你知道了。+2 经验","Ha! +2 XP":"哈哈！+2 经验","Daily goal complete. Beautiful work.":"今日目标达成，太棒了！",
+"Ktir mni7! Keep going.":"Ktir mni7！（太好了！）继续加油。","Bravo 3aleik!":"Bravo 3aleik！（你真棒！）","Yalla yalla, you’re on fire.":"Yalla yalla，你状态火热！","Soon you’ll bargain like a local.":"很快你就能像当地人一样砍价了。","Ya batal! Mashi el 7al.":"Ya batal！（真英雄！）Mashi el 7al（一切顺利）。","Your friends will be impressed.":"你的朋友会刮目相看。","Mistakes are normal. Even Lebanese mix up their French.":"犯错很正常，连黎巴嫩人也会把法语说混。",
+"I want":"我想要","coffee":"咖啡","and":"和","manoushe":"曼奇什","what":"什么","is there":"有","isn’t":"没有","there":"那里","how much":"多少钱","this":"这个","expensive":"贵","very":"很","lower":"降低","a little":"一点","where":"哪里","the":"（冠词）","bathroom":"洗手间","no":"不","there is":"有","problem":"问题","I":"我","good":"好","you":"你","how":"怎么样","chill":"悠闲","just":"只是","now":"现在","I work":"我工作"};
+P.forEach((p,i)=>{ZH[p[2]]=ZP[i][0];ZH[p[3]]=ZP[i][1];ZH[p[2].replace(/ \(.*\)/,"")]=ZP[i][0].replace(/（.*）/,"")});
+RP.forEach((r,i)=>{ZH[r[4]]=ZRP[i][0];ZH[r[5]]=ZRP[i][1]});
+FF.forEach((x,i)=>{ZH[x[0]]=ZFF[i][0];ZH[x[1]]=ZFF[i][1]});
+JK.forEach((x,i)=>{ZH[x[0]]=ZJK[i][0];ZH[x[1]]=ZJK[i][1];ZH[x[3]]=ZJK[i][2]});
+ST.forEach((x,i)=>{const z=ZST[i];ZH[x[0]]=z[0];x[1].forEach((l,j)=>{ZH[l[2]]=z[1][j]});ZH[x[2]]=z[2];x[3].forEach((o,j)=>{ZH[o]=z[3][j]})});
+SB.forEach((x,i)=>{ZH[x[1]]=ZSB[i]});
+ND.forEach((x,i)=>{ZH[x[0]]=ZND[i]});
+const Zt=x=>ZH[x]!==undefined?ZH[x]:x;
+const ZR=[[/^Level (\d+) · (\d+) XP$/,(m,a,b)=>"等级 "+a+" · "+b+" 经验"],[/^Level (\d+) · PIN$/,(m,a)=>"等级 "+a+" · 有密码"],[/^Level (\d+)$/,(m,a)=>"等级 "+a],[/^(\d+) XP$/,(m,a)=>a+" 经验"],[/^(\d+) days?$/,(m,a)=>"连续 "+a+" 天"],[/^(\d+) learned$/,(m,a)=>"已学 "+a],[/^Altitude ([\d,]+) m$/,(m,a)=>"海拔 "+a+" 米"],[/^(\d+) \/ 30 XP today$/,(m,a)=>"今日 "+a+" / 30 经验"],
+[/^(\d+) of (\d+) replies learned$/,(m,a,b)=>"已学会 "+a+" / "+b+" 个回应"],[/^(\d+) of (\d+)$/,(m,a,b)=>"第 "+a+" / "+b+" 条"],[/^Joke (\d+) of (\d+)$/,(m,a,b)=>"笑话 "+a+" / "+b],[/^(.+) \(you\)$/,(m,a)=>a+"（你）"],[/^Delete (.+)\?$/,(m,a)=>"删除 "+a+"？"],
+[/^Ahlan (.+)! Ready for a few minutes\?$/,(m,a)=>"Ahlan "+a+"！准备好练几分钟了吗？"],[/^Welcome back, (.+)\. Yalla!$/,(m,a)=>"欢迎回来，"+a+"。Yalla！"],[/^\+10 XP\. “(.+)” is yours now\.$/,(m,a)=>"+10 经验。“"+a+"”已经是你的了！"],
+[/^Match (\d+)% · (.+)$/,(m,a,b)=>"匹配度 "+a+"% · "+Zt(b)],[/^Which number is (.+)\?$/,(m,a)=>"哪个数字代表："+Zt(a)+"？"],[/^([✓○]) (.+)$/,(m,a,b)=>a+" "+Zt(b)],[/^• (.+)$/,(m,a)=>"• "+Zt(a)],[/^Speech check unavailable \((.+)\)\. Switching to record and compare\.$/,(m,a)=>"语音检查不可用（"+a+"）。已切换为录音对比。"]];
+function zt(str){const t=str.trim();if(!t)return null;const z=ZH[t];if(z!==undefined)return str.replace(t,()=>z);for(const [re,f] of ZR){if(re.test(t))return str.replace(t,()=>t.replace(re,f))}return null}
+function trPh(el){if(!el.getAttribute)return;const ph=el.getAttribute("placeholder");if(ph===null)return;if(L==="zh"){if(el._p===undefined&&ZH[ph]){el._p=ph;el.setAttribute("placeholder",ZH[ph])}}else if(el._p!==undefined){el.setAttribute("placeholder",el._p);el._p=undefined}}
+function trNode(n){if(n.nodeType===3){const p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|TITLE)$/.test(p.nodeName))return;
+if(L==="zh"){if(n._o===undefined){const z=zt(n.nodeValue);if(z!==null){n._o=n.nodeValue;n.nodeValue=z}}}else if(n._o!==undefined){n.nodeValue=n._o;n._o=undefined}}
+else if(n.nodeType===1){if(/^(SCRIPT|STYLE)$/.test(n.nodeName))return;trPh(n);for(let c=n.firstChild;c;c=c.nextSibling)trNode(c)}}
+new MutationObserver(ms=>{if(L!=="zh")return;ms.forEach(m=>{m.addedNodes.forEach(trNode);if(m.type==="characterData")trNode(m.target)})}).observe(document.body,{childList:true,subtree:true,characterData:true});
+function setDate(){$("#date").textContent=new Date().toLocaleDateString(L==="zh"?"zh-CN":"en-GB",{weekday:"long",day:"numeric",month:"long"})}
+let fontsOn=0;
+function applyLang(l){L=l;S.set("@lang",l);document.documentElement.lang=l==="zh"?"zh-CN":"en";document.title=l==="zh"?"Yalla Lebnene · 学黎巴嫩语":"Yalla Lebnene · Speak Lebanese";
+document.querySelectorAll(".langseg button").forEach(b=>{b.className=b.dataset.l===l?"on":""});
+trNode(document.body);setDate();setGreet();render();if($("#s-prog").classList.contains("on"))renderProg();if($("#login").style.display==="block")renderLogin();
+if(l==="en"&&!WX&&!fontsOn){fontsOn=1;const k=document.createElement("link");k.rel="stylesheet";k.href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;500&display=swap";document.head.append(k)}}
+["lang1","lang2","lang3"].forEach(id=>{const e=$("#"+id);e.innerHTML='<button data-l="en">EN</button><button data-l="zh">中文</button>';e.onclick=ev=>{const l=ev.target.dataset.l;if(l&&l!==L)applyLang(l)}});
+if(WX){const w=$("#wxb");w.style.display="block";w.innerHTML='<div style="font-size:15px">在微信内打开时，跟读和麦克风功能可能受限。请点右上角“…” → “在浏览器中打开”。<div class="tip">Voice features may be limited inside WeChat. Tap “…” → “Open in browser”.</div></div>'}
+applyLang(L);
+boot();
+</script></body></html>
